@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Travel Destination Guide — Moraine & More</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-haze" aria-hidden="true"></div>
+
+  <header class="site-nav" role="banner" aria-label="Main navigation">
+    <div class="brand">
+      <div class="logo">TD</div>
+      <div class="brand-text">
+        <h1>Travel Destination Guide</h1>
+        <p>Top landscapes, photos, quick facts & visiting info</p>
+      </div>
+    </div>
+
+    <nav class="top-links" role="navigation" aria-label="Primary">
+      <a href="#explore">Explore</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <span class="eyebrow">WORLDWIDE • LANDSCAPES</span>
+      <h2 id="hero-title">Handpicked landscapes: where they are, when to go, and what to expect</h2>
+      <p class="lead">A compact guide to five stunning places — practical visiting details included so you can plan faster.</p>
+      <div class="hero-cta">
+        <button class="btn-primary" id="btn-explore">Explore Destinations</button>
+      </div>
+    </section>
+
+    <section id="explore" class="section" aria-labelledby="explore-title">
+      <h3 id="explore-title" class="sr-only">Explore Destinations</h3>
+
+      <div class="grid" id="destGrid" aria-live="polite">
+        <!-- 1: Moraine Lake -->
+        <article class="card" data-index="0" tabindex="0" aria-label="Moraine Lake">
+          <div class="card-visual">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=85" alt="Moraine Lake, Alberta">
+          </div>
+          <div class="card-body">
+            <div class="kicker">CANADA</div>
+            <h4 class="title">Moraine Lake — Valley of the Ten Peaks</h4>
+            <p class="desc">A glacier-fed alpine lake famous for its turquoise color framed by the Ten Peaks. Iconic viewpoints and easy lakeside walks.</p>
+
+            <div class="meta">
+              <div class="pill">Location: Banff National Park, Alberta, Canada</div>
+              <div class="pill">Best time: mid-June to early Oct (lake thawed & accessible)</div>
+              <div class="pill">Opening / Access: Park pass required (daily pass for Banff). Plan for early arrival or shuttle during summer.</div>
+              <div class="pill">Typical fee: Banff daily admission (adult) ≈ CA$11 / day (park pass). Verify before visiting.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2: Santorini -->
+        <article class="card" data-index="1" tabindex="0" aria-label="Santorini">
+          <div class="card-visual">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=85" alt="Santorini caldera">
+          </div>
+          <div class="card-body">
+            <div class="kicker">GREECE</div>
+            <h4 class="title">Santorini — Caldera & Sunset Towns</h4>
+            <p class="desc">Whitewashed villages clinging to the caldera with dramatic sunsets, volcanic beaches, and archaeological sites like Akrotiri.</p>
+
+            <div class="meta">
+              <div class="pill">Location: Thira (Santorini), Aegean Sea, Greece</div>
+              <div class="pill">Best time: Late Apr–Jun & Sep–Oct (warmer but less crowded)</div>
+              <div class="pill">Opening: Most towns are open year-round; specific sites (Akrotiri, museums) have set hours.</div>
+              <div class="pill">Typical fee: Museum/site fees vary (e.g., Akrotiri archaeological site has an entrance fee; check local site for current price).</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3: Mount Fuji -->
+        <article class="card" data-index="2" tabindex="0" aria-label="Mount Fuji">
+          <div class="card-visual">
+            <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1600&q=85" alt="Mount Fuji">
+          </div>
+          <div class="card-body">
+            <div class="kicker">JAPAN</div>
+            <h4 class="title">Mount Fuji — Japan's Sacred Peak</h4>
+            <p class="desc">Japan’s iconic stratovolcano — climbing is seasonal and regulated; many hikers prefer to summit during official season.</p>
+
+            <div class="meta">
+              <div class="pill">Location: Honshu, near Tokyo (Fujinomiya/Yamanashi/Shizuoka)</div>
+              <div class="pill">Season: Official climbing season is typically early July–mid September</div>
+              <div class="pill">Rules: Recent seasons introduced entry/management fees & visitor limits on popular trails; book/verify before climbing.</div>
+              <div class="pill">Typical fee: Trail access/management fees have been introduced (varies by trail & year) — check official Fuji climb notices.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4: Machu Picchu -->
+        <article class="card" data-index="3" tabindex="0" aria-label="Machu Picchu">
+          <div class="card-visual">
+            <img src="https://images.unsplash.com/photo-1546594913-5f6f7b6b1c7f?auto=format&fit=crop&w=1600&q=85" alt="Machu Picchu">
+          </div>
+          <div class="card-body">
+            <div class="kicker">PERU</div>
+            <h4 class="title">Machu Picchu — Inca Citadel</h4>
+            <p class="desc">World-famous archaeological site perched above the Urubamba River — access is controlled with timed tickets and capacity limits.</p>
+
+            <div class="meta">
+              <div class="pill">Location: Cusco region, Peru (Inca Trail & train access)</div>
+              <div class="pill">Opening: Site operates daily with time-slotted entry — buy official tickets in advance</div>
+              <div class="pill">Tickets: Must be purchased via the Peruvian government platform; routes & prices depend on chosen circuit.</div>
+              <div class="pill">Typical fee: Official tickets vary by category and year — book early (limited daily availability).</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5: Serengeti -->
+        <article class="card" data-index="4" tabindex="0" aria-label="Serengeti National Park">
+          <div class="card-visual">
+            <img src="https://images.unsplash.com/photo-1542181961-7c6720f78c33?auto=format&fit=crop&w=1600&q=85" alt="Serengeti">
+          </div>
+          <div class="card-body">
+            <div class="kicker">TANZANIA</div>
+            <h4 class="title">Serengeti National Park — African Safari</h4>
+            <p class="desc">Vast savannah famous for its great migration, big cats, and classic safari experience. Lodges and fees vary by zone & season.</p>
+
+            <div class="meta">
+              <div class="pill">Location: Northern Tanzania</div>
+              <div class="pill">Best time: June–October (dry season & wildlife concentration)</div>
+              <div class="pill">Opening/Access: Park open year-round; guided game drives are the norm</div>
+              <div class="pill">Typical fee: Non-resident adult park fees are commonly tens of USD per day (varies; check official park tariffs).</div>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <footer class="site-foot" id="about" role="contentinfo">
+      <p><strong>Practical notes</strong></p>
+      <p>Opening hours, permitted access, and ticket prices change — always verify on official park/museum sites before traveling.</p>
+      <p style="margin-top:10px">© 2025 Travel Destination Guide</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
